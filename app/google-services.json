@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "208909392884",
+    "project_id": "rmas-c2a0b",
+    "storage_bucket": "rmas-c2a0b.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:208909392884:android:ff5f1213c65f83b00137a1",
+        "android_client_info": {
+          "package_name": "com.example.rmas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAih-nfhI30y3qg3NdJgHqcSRysP50nwOo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
